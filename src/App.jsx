@@ -156,7 +156,7 @@ export default function App() {
         playLine('van');
       } else {
         tone([[330, .1]], save.sound);
-        say(`Vänd ⇄ låses upp på pussel ${FLIP_LEVEL}. Just nu: vrid genom att tryck!`, '');
+        say(`Vänd ⇄ låses upp på pussel ${FLIP_LEVEL}. Just nu: tryck på biten för att vrida den!`, '');
         playLine('van-las');
       }
     }, 450);
